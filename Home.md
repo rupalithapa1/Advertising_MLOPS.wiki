@@ -11,8 +11,5 @@ Contents<br>
 [Technologies Used](https://github.com/rupalithapa1/Advertising_MLOPS/wiki/Technologies-Used)<br>
 [How to Use](https://github.com/rupalithapa1/Advertising_MLOPS/wiki/How-To-Use)<br>
 [API Endpoints](https://github.com/rupalithapa1/Advertising_MLOPS/wiki/API-Endpoints)<br>
-[Future Work](https://github.com/rupalithapa1/Advertising_MLOPS/wiki/Home/_edit#future-work)<br>
-
-
-
+[Future Work](https://github.com/rupalithapa1/Advertising_MLOPS/wiki/Future-Work)<br>
 
