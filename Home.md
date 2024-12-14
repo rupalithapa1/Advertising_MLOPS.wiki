@@ -8,7 +8,7 @@ Contents<br>
 [Project Overview](https://github.com/rupalithapa1/Advertising_MLOPS/wiki/Project-Overview)<br>
 [Dataset Description](https://github.com/rupalithapa1/Advertising_MLOPS/wiki/Home/_edit#dataset-description)<br>
 [Workflow](https://github.com/rupalithapa1/Advertising_MLOPS/wiki/Workflow)<br>
-[Technologies Used](https://github.com/rupalithapa1/Advertising_MLOPS/wiki/Home/_edit#technologies-used)<br>
+[Technologies Used](https://github.com/rupalithapa1/Advertising_MLOPS/wiki/Technologies-Used)<br>
 [How to Use](https://github.com/rupalithapa1/Advertising_MLOPS/wiki/Home/_edit#how-to-use)<br>
 [API Endpoints](https://github.com/rupalithapa1/Advertising_MLOPS/wiki/Home/_edit#api-endpoints)<br>
 [Future Work](https://github.com/rupalithapa1/Advertising_MLOPS/wiki/Home/_edit#future-work)<br>
@@ -24,30 +24,6 @@ Contents<br>
 
 
 
-Technologies Used<br>
-Programming Languages: Python
-Libraries:
-pandas, numpy for data preprocessing.
-matplotlib, seaborn for visualizations.
-scikit-learn for model development and evaluation.
-Deployment Tools: Flask/FastAPI, Docker
-
-How to Use<br>
-1. Clone the Repository
-bash
-Copy code
-git clone https://github.com/rupalithapa1/Advertising_MLOPS.git
-cd Advertising_MLOPS
-2. Install Dependencies
-bash
-Copy code
-pip install -r requirements.txt
-3. Run the Application
-bash
-Copy code
-python app.py
-4. Access the API
-Visit http://localhost:5000/ in your browser or use tools like Postman to interact with the API.
 
 
 API Endpoints<br>
