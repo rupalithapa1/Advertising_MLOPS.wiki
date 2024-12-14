@@ -5,22 +5,21 @@ Welcome to the Advertising_MLOPS Project Wiki!
 This Wiki provides detailed documentation for the Advertising_MLOPS project. Here, you will find information about the dataset, project workflow, technologies used, and instructions on how to replicate and extend the project.
 
 Contents<br>
-[Project Overview]([Project Overview](https://github.com/rupalithapa1/Advertising_MLOPS/wiki/_new#project-overview))<br>
-[Dataset Description][Dataset Description](https://github.com/rupalithapa1/Advertising_MLOPS/wiki/_new#dataset-description)(https://github.com/rupalithapa1/Advertising_MLOPS/wiki/_new#dataset-description)tps://github.com/rupalithapa1/Advertising_MLOPS/wiki/_new#dataset-description)<br>
-[Workflow](https://github.com/rupalithapa1/Advertising_MLOPS/wiki/_new#wo[Workflow](https://github.com/rupalithapa1/Advertising_MLOPS/wiki/_new#workflow)rkflow)<br>
-[Technologies Used](https://github.com/rupalithapa1/Advertising_MLOPS/wiki/_new#technologies-used)<br>
-[How to Use](https://github.com/rupalithapa1/Advertising_MLOPS/wiki/_new#how-to-use)<br>
-[API Endpoints](https://github.com/rupalithapa1/Advertising_MLOPS/wiki/_new#api-endpoints)<br>
-[Future Work](https://github.com/rupalithapa1/Advertising_MLOPS/wiki/_new#future-work)<br>
+[Project Overview](https://github.com/rupalithapa1/Advertising_MLOPS/wiki/Home/_edit#project-overview)
+[Dataset Description](https://github.com/rupalithapa1/Advertising_MLOPS/wiki/Home/_edit#dataset-description)
+[Workflow](https://github.com/rupalithapa1/Advertising_MLOPS/wiki/Home/_edit#workflow)
+[Technologies Used](https://github.com/rupalithapa1/Advertising_MLOPS/wiki/Home/_edit#technologies-used)
+[How to Use](https://github.com/rupalithapa1/Advertising_MLOPS/wiki/Home/_edit#how-to-use)
+[API Endpoints](https://github.com/rupalithapa1/Advertising_MLOPS/wiki/Home/_edit#api-endpoints)
+[Future Work](https://github.com/rupalithapa1/Advertising_MLOPS/wiki/Home/_edit#future-work)
 
-Project Overview <br>
-The Advertising_MLOPS project aims to predict product sales based on advertising budgets for TV, radio, and newspaper. This project not only includes data analysis and machine learning but also integrates MLOps practices for deployment and scalability.
 
-Key highlights:<br>
 
-End-to-end implementation of a machine learning pipeline.
-Deployment of the model via REST APIs using Flask/FastAPI.
-Insights into the impact of advertising on sales.
+
+
+
+
+
 
 
 
