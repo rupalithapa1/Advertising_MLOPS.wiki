@@ -5,13 +5,13 @@ Welcome to the Advertising_MLOPS Project Wiki!
 This Wiki provides detailed documentation for the Advertising_MLOPS project. Here, you will find information about the dataset, project workflow, technologies used, and instructions on how to replicate and extend the project.
 
 Contents
-[Project Overview](https://github.com/rupalithapa1/Advertising_MLOPS/wiki/_new#project-overview)
-[Dataset Description](https://github.com/rupalithapa1/Advertising_MLOPS/wiki/_new#dataset-description)
-[Workflow](https://github.com/rupalithapa1/Advertising_MLOPS/wiki/_new#workflow)
-[Technologies Used](https://github.com/rupalithapa1/Advertising_MLOPS/wiki/_new#technologies-used)
-[How to Use](https://github.com/rupalithapa1/Advertising_MLOPS/wiki/_new#how-to-use)
-[API Endpoints](https://github.com/rupalithapa1/Advertising_MLOPS/wiki/_new#api-endpoints)
-[Future Work](https://github.com/rupalithapa1/Advertising_MLOPS/wiki/_new#future-work)
+[Project Overview](https://github.com/rupalithapa1/Advertising_MLOPS/wiki/_new#project-overview)<br>
+[Dataset Description](https://github.com/rupalithapa1/Advertising_MLOPS/wiki/_new#dataset-description)<br>
+[Workflow](https://github.com/rupalithapa1/Advertising_MLOPS/wiki/_new#workflow)<br>
+[Technologies Used](https://github.com/rupalithapa1/Advertising_MLOPS/wiki/_new#technologies-used)<br>
+[How to Use](https://github.com/rupalithapa1/Advertising_MLOPS/wiki/_new#how-to-use)<br>
+[API Endpoints](https://github.com/rupalithapa1/Advertising_MLOPS/wiki/_new#api-endpoints)<br>
+[Future Work](https://github.com/rupalithapa1/Advertising_MLOPS/wiki/_new#future-work)<br>
 
 Project Overview
 The Advertising_MLOPS project aims to predict product sales based on advertising budgets for TV, radio, and newspaper. This project not only includes data analysis and machine learning but also integrates MLOps practices for deployment and scalability.
