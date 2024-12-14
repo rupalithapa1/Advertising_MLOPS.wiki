@@ -1,4 +1,4 @@
-Dataset Description<br>
+**Dataset Description**<br>
 The dataset contains 200 observations and 4 key columns:<br>
 
 **TV**: Advertising budget for TV (in $1000).<br>
