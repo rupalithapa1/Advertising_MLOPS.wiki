@@ -7,7 +7,7 @@ This Wiki provides detailed documentation for the Advertising_MLOPS project. Her
 Contents<br>
 [Project Overview](https://github.com/rupalithapa1/Advertising_MLOPS/wiki/Project-Overview)<br>
 [Dataset Description](https://github.com/rupalithapa1/Advertising_MLOPS/wiki/Home/_edit#dataset-description)<br>
-[Workflow](https://github.com/rupalithapa1/Advertising_MLOPS/wiki/Home/_edit#workflow)<br>
+[Workflow](https://github.com/rupalithapa1/Advertising_MLOPS/wiki/Workflow)<br>
 [Technologies Used](https://github.com/rupalithapa1/Advertising_MLOPS/wiki/Home/_edit#technologies-used)<br>
 [How to Use](https://github.com/rupalithapa1/Advertising_MLOPS/wiki/Home/_edit#how-to-use)<br>
 [API Endpoints](https://github.com/rupalithapa1/Advertising_MLOPS/wiki/Home/_edit#api-endpoints)<br>
