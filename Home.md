@@ -5,13 +5,13 @@ Welcome to the Advertising_MLOPS Project Wiki!
 This Wiki provides detailed documentation for the Advertising_MLOPS project. Here, you will find information about the dataset, project workflow, technologies used, and instructions on how to replicate and extend the project.
 
 Contents<br>
-[Project Overview](https://github.com/rupalithapa1/Advertising_MLOPS/wiki/Project-Overview)
-[Dataset Description](https://github.com/rupalithapa1/Advertising_MLOPS/wiki/Home/_edit#dataset-description)
-[Workflow](https://github.com/rupalithapa1/Advertising_MLOPS/wiki/Home/_edit#workflow)
-[Technologies Used](https://github.com/rupalithapa1/Advertising_MLOPS/wiki/Home/_edit#technologies-used)
-[How to Use](https://github.com/rupalithapa1/Advertising_MLOPS/wiki/Home/_edit#how-to-use)
-[API Endpoints](https://github.com/rupalithapa1/Advertising_MLOPS/wiki/Home/_edit#api-endpoints)
-[Future Work](https://github.com/rupalithapa1/Advertising_MLOPS/wiki/Home/_edit#future-work)
+[Project Overview](https://github.com/rupalithapa1/Advertising_MLOPS/wiki/Project-Overview)<br>
+[Dataset Description](https://github.com/rupalithapa1/Advertising_MLOPS/wiki/Home/_edit#dataset-description)<br>
+[Workflow](https://github.com/rupalithapa1/Advertising_MLOPS/wiki/Home/_edit#workflow)<br>
+[Technologies Used](https://github.com/rupalithapa1/Advertising_MLOPS/wiki/Home/_edit#technologies-used)<br>
+[How to Use](https://github.com/rupalithapa1/Advertising_MLOPS/wiki/Home/_edit#how-to-use)<br>
+[API Endpoints](https://github.com/rupalithapa1/Advertising_MLOPS/wiki/Home/_edit#api-endpoints)<br>
+[Future Work](https://github.com/rupalithapa1/Advertising_MLOPS/wiki/Home/_edit#future-work)<br>
 
 
 
@@ -23,35 +23,6 @@ Contents<br>
 
 
 
-Dataset Description<br>
-The dataset contains 200 observations and 4 key columns:
-
-TV: Advertising budget for TV (in $1000).
-radio: Advertising budget for radio (in $1000).
-newspaper: Advertising budget for newspapers (in $1000).
-sales: Sales generated (in millions of dollars).
-Missing Data:
-Columns like TV, radio, and newspaper contain missing values, which were addressed using imputation techniques.
-
-
-
-Workflow<br>
-Step 1: Exploratory Data Analysis (EDA)
-Visualized relationships between advertising budgets and sales.
-Observed high correlation between sales and TV/radio budgets, but weak correlation with newspaper.
-Identified missing values and addressed them during preprocessing.
-Step 2: Data Preprocessing
-Handled missing values using SimpleImputer.
-Standardized features using StandardScaler.
-Split the dataset into training and testing sets.
-Step 3: Model Development
-Chose Linear Regression as the predictive model.
-Used KFold Cross-Validation to ensure robust evaluation.
-Tuned hyperparameters using GridSearchCV for optimal performance.
-Step 4: Deployment
-Created a REST API using Flask/FastAPI for serving predictions.
-Dockerized the application to ensure scalability and portability.
-API endpoints allow users to input advertising budgets and receive sales predictions.
 
 Technologies Used<br>
 Programming Languages: Python
