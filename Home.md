@@ -4,24 +4,27 @@ Home
 Welcome to the Advertising_MLOPS Project Wiki!
 This Wiki provides detailed documentation for the Advertising_MLOPS project. Here, you will find information about the dataset, project workflow, technologies used, and instructions on how to replicate and extend the project.
 
-Contents
-[Project Overview](https://github.com/rupalithapa1/Advertising_MLOPS/wiki/_new#project-overview)<br>
-[Dataset Description](https://github.com/rupalithapa1/Advertising_MLOPS/wiki/_new#dataset-description)<br>
-[Workflow](https://github.com/rupalithapa1/Advertising_MLOPS/wiki/_new#workflow)<br>
+Contents<br>
+[Project Overview]([Project Overview](https://github.com/rupalithapa1/Advertising_MLOPS/wiki/_new#project-overview))<br>
+[Dataset Description][Dataset Description](https://github.com/rupalithapa1/Advertising_MLOPS/wiki/_new#dataset-description)(https://github.com/rupalithapa1/Advertising_MLOPS/wiki/_new#dataset-description)tps://github.com/rupalithapa1/Advertising_MLOPS/wiki/_new#dataset-description)<br>
+[Workflow](https://github.com/rupalithapa1/Advertising_MLOPS/wiki/_new#wo[Workflow](https://github.com/rupalithapa1/Advertising_MLOPS/wiki/_new#workflow)rkflow)<br>
 [Technologies Used](https://github.com/rupalithapa1/Advertising_MLOPS/wiki/_new#technologies-used)<br>
 [How to Use](https://github.com/rupalithapa1/Advertising_MLOPS/wiki/_new#how-to-use)<br>
 [API Endpoints](https://github.com/rupalithapa1/Advertising_MLOPS/wiki/_new#api-endpoints)<br>
 [Future Work](https://github.com/rupalithapa1/Advertising_MLOPS/wiki/_new#future-work)<br>
 
-Project Overview
+Project Overview <br>
 The Advertising_MLOPS project aims to predict product sales based on advertising budgets for TV, radio, and newspaper. This project not only includes data analysis and machine learning but also integrates MLOps practices for deployment and scalability.
 
-Key highlights:
+Key highlights:<br>
 
 End-to-end implementation of a machine learning pipeline.
 Deployment of the model via REST APIs using Flask/FastAPI.
 Insights into the impact of advertising on sales.
-Dataset Description
+
+
+
+Dataset Description<br>
 The dataset contains 200 observations and 4 key columns:
 
 TV: Advertising budget for TV (in $1000).
@@ -31,7 +34,9 @@ sales: Sales generated (in millions of dollars).
 Missing Data:
 Columns like TV, radio, and newspaper contain missing values, which were addressed using imputation techniques.
 
-Workflow
+
+
+Workflow<br>
 Step 1: Exploratory Data Analysis (EDA)
 Visualized relationships between advertising budgets and sales.
 Observed high correlation between sales and TV/radio budgets, but weak correlation with newspaper.
@@ -48,14 +53,16 @@ Step 4: Deployment
 Created a REST API using Flask/FastAPI for serving predictions.
 Dockerized the application to ensure scalability and portability.
 API endpoints allow users to input advertising budgets and receive sales predictions.
-Technologies Used
+
+Technologies Used<br>
 Programming Languages: Python
 Libraries:
 pandas, numpy for data preprocessing.
 matplotlib, seaborn for visualizations.
 scikit-learn for model development and evaluation.
 Deployment Tools: Flask/FastAPI, Docker
-How to Use
+
+How to Use<br>
 1. Clone the Repository
 bash
 Copy code
@@ -72,7 +79,9 @@ python app.py
 4. Access the API
 Visit http://localhost:5000/ in your browser or use tools like Postman to interact with the API.
 
-API Endpoints
+
+API Endpoints<br>
+
 1. /predict
 Method: POST
 Description: Predict sales based on advertising budgets.
@@ -90,7 +99,9 @@ Copy code
 {
   "predicted_sales": 22.1
 }
-Future Work
+
+
+Future Work<br>
 Add support for advanced machine learning models (e.g., Ridge Regression, Random Forest).
 Implement a CI/CD pipeline for automated testing and deployment.
 Enhance the API with user authentication.
